@@ -1,0 +1,33 @@
+-- Create these measures in the corresponding tables in Power BI.
+-- Percent fields in the source are stored as decimals (e.g. 0.82 = 82%).
+
+-- STUDENTS
+Total Students = DISTINCTCOUNT(Students[StudentID])
+Average Total Marks = AVERAGE(Students[Total Marks])
+Average SGPA = AVERAGE(Students[SGPA])
+Passed Students = CALCULATE(DISTINCTCOUNT(Students[StudentID]), Students[Result] = "Pass")
+Failed Students = CALCULATE(DISTINCTCOUNT(Students[StudentID]), Students[Result] = "Fail")
+Pass Percentage = DIVIDE([Passed Students], [Total Students], 0)
+
+-- ATTENDANCE
+Average Attendance = AVERAGE(Attendance[Attendance %])
+Students with Attendance Shortage = CALCULATE(DISTINCTCOUNT(Attendance[StudentID]), Attendance[Status] = "Shortage")
+Classes Held = SUM(Attendance[Classes Held])
+Classes Attended = SUM(Attendance[Classes Attended])
+
+-- FACULTY
+Total Faculty = DISTINCTCOUNT(Faculty[FacultyID])
+Average Faculty Performance = AVERAGE(Faculty[Performance Score])
+Average Student Feedback = AVERAGE(Faculty[Student Feedback])
+
+-- PLACEMENTS (source has one row per placement record, no StudentID column)
+Placement Records = COUNTROWS(Placements)
+Placed Records = CALCULATE(COUNTROWS(Placements), Placements[Status] = "Placed")
+Placement Record Rate = DIVIDE([Placed Records], [Placement Records], 0)
+Average Package LPA = AVERAGE(Placements[Package LPA])
+
+-- COURSES
+Total Courses = DISTINCTCOUNT(Courses[CourseCode])
+Average Course Marks = AVERAGE(Courses[Avg Marks])
+Average Course Pass Rate = AVERAGE(Courses[Pass Rate])
+Average Course Rating = AVERAGE(Courses[Rating])

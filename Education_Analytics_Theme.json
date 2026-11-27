@@ -1,0 +1,43 @@
+{
+  "name": "Education Analytics - Navy Teal",
+  "dataColors": [
+    "#123B5D",
+    "#0F8B8D",
+    "#4EA5D9",
+    "#F4A261",
+    "#6C757D",
+    "#79B4A1",
+    "#D96C75",
+    "#8A78B5"
+  ],
+  "background": "#F4F7FA",
+  "foreground": "#183247",
+  "tableAccent": "#0F8B8D",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 13,
+            "color": {
+              "solid": {
+                "color": "#183247"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

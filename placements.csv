@@ -1,0 +1,151 @@
+﻿PlacementID,Student Name,Branch,Year,CGPA,Status,Company,Sector,Role,Offer Type,Package LPA,Rank Key
+PL2001,Pooja Gupta,CSE,2025,7.56,Not Placed,,,,,,
+PL2002,Sakshi Ansari,ECE,2026,8.4,Placed,Intel,Electronics & Semiconductor,Hardware Design Engineer,On-Campus,21,21.000006
+PL2003,Swati Siddiqui,CSE,2024,6.77,Placed,EY,Consulting & Analytics,Associate Consultant,On-Campus,5.5,5.500007
+PL2004,Neha Tiwari,CE,2025,8.02,Not Placed,,,,,,
+PL2005,Pooja Chauhan,ECE,2023,6.19,Placed,Deloitte,Consulting & Analytics,Business Analyst,On-Campus,8.2,8.200009
+PL2006,Neha Reddy,ME,2024,7.66,Placed,Capgemini,IT Services,Associate Software Engineer,On-Campus,5.8,5.80001
+PL2007,Utkarsh Agarwal,ME,2025,8.02,Placed,KPMG,Consulting & Analytics,Associate Consultant,On-Campus,6.4,6.400011
+PL2008,Jhanvi Gupta,CSE,2026,7.58,Placed,Wipro,IT Services,Systems Engineer,On-Campus,5.5,5.500012
+PL2009,Ananya Banerjee,CSE,2024,5.95,Placed,Infosys,IT Services,Systems Engineer,On-Campus,3.6,3.600013
+PL2010,Lakshay Singh,IT,2025,5.8,Not Placed,,,,,,
+PL2011,Kavya Thakur,ECE,2026,7.9,Placed,Texas Instruments,Electronics & Semiconductor,Hardware Design Engineer,On-Campus,20.5,20.500015
+PL2012,Pranav Verma,ECE,2025,7.74,Placed,Cognizant,IT Services,Associate Software Engineer,On-Campus,5.2,5.200016
+PL2013,Garima Srivastava,CSE,2023,6.98,Not Placed,,,,,,
+PL2014,Jhanvi Dubey,CSE,2024,7.35,Placed,Adobe,Product & Startups,Associate Product Engineer,On-Campus,30.6,30.600018
+PL2015,Kavya Jain,CE,2024,7.04,Placed,Tata Motors,Core Engineering,Production Engineer,On-Campus,6.6,6.600019
+PL2016,Kavya Joshi,CE,2025,7.63,Placed,L&T,Core Engineering,Design Engineer,On-Campus,6.8,6.80002
+PL2017,Pallavi Reddy,ECE,2023,7.48,Placed,Intel,Electronics & Semiconductor,Hardware Design Engineer,On-Campus,19,19.000021
+PL2018,Aarav Tiwari,IT,2025,7.47,Placed,Cognizant,IT Services,Systems Engineer,On-Campus,5,5.000022
+PL2019,Pallavi Iyer,ECE,2024,8.65,Placed,Cognizant,IT Services,Associate Software Engineer,On-Campus,5.9,5.900023
+PL2020,Devansh Das,ECE,2025,8.02,Placed,Intel,Electronics & Semiconductor,Verification Engineer,On-Campus,19.6,19.600024
+PL2021,Varun Srivastava,CSE,2026,7.76,Placed,Infosys,IT Services,Analyst Programmer,On-Campus,4.6,4.600025
+PL2022,Pallavi Goel,ECE,2023,7.83,Placed,Intel,Electronics & Semiconductor,Verification Engineer,On-Campus,17.7,17.700026
+PL2023,Kartik Malik,CSE,2026,7.14,Not Placed,,,,,,
+PL2024,Pranav Chauhan,CSE,2026,9.05,Placed,Wipro,IT Services,Graduate Engineer Trainee,Off-Campus,5.7,5.700028
+PL2025,Mayank Siddiqui,ECE,2025,8.12,Not Placed,,,,,,
+PL2026,Aarushi Singh,IT,2025,7.56,Placed,Wipro,IT Services,Associate Software Engineer,On-Campus,5.2,5.20003
+PL2027,Kavya Mehta,IT,2023,8.68,Placed,Zoho,Product & Startups,Software Development Engineer,On-Campus,11.4,11.400031
+PL2028,Pranav Mishra,CSE,2025,7.03,Placed,Tech Mahindra,IT Services,Graduate Engineer Trainee,On-Campus,4.6,4.600032
+PL2029,Rajat Mittal,ECE,2024,7.96,Placed,Accenture,Consulting & Analytics,Business Analyst,On-Campus,7.7,7.700033
+PL2030,Tanvi Bansal,ECE,2024,6.99,Placed,Accenture,Consulting & Analytics,Business Analyst,Pool Campus,5.6,5.600034
+PL2031,Tarun Mishra,ECE,2024,7.92,Placed,Samsung R&D,Electronics & Semiconductor,Verification Engineer,On-Campus,13.5,13.500035
+PL2032,Vishal Tyagi,IT,2026,6.88,Placed,Amazon,Product & Startups,Associate Product Engineer,On-Campus,22.9,22.900036
+PL2033,Manish Malik,CSE,2026,8.8,Not Placed,,,,,,
+PL2034,Isha Nair,ECE,2026,6.25,Placed,Texas Instruments,Electronics & Semiconductor,Embedded Software Engineer,On-Campus,12,12.000038
+PL2035,Aarushi Rastogi,ECE,2025,7.93,Placed,Intel,Electronics & Semiconductor,Hardware Design Engineer,On-Campus,19.2,19.200039
+PL2036,Pankaj Reddy,CSE,2025,6.66,Not Placed,,,,,,
+PL2037,Swati Saxena,IT,2025,7.46,Placed,Wipro,IT Services,Systems Engineer,Off-Campus,4,4.000041
+PL2038,Nandini Rawat,IT,2024,8.6,Placed,Microsoft,Product & Startups,Associate Product Engineer,Pool Campus,44.4,44.400042
+PL2039,Devansh Sharma,IT,2023,7.49,Placed,KPMG,Consulting & Analytics,Technology Analyst,On-Campus,6.5,6.500043
+PL2040,Shubham Rawat,CE,2024,7.65,Not Placed,,,,,,
+PL2041,Yash Malik,ME,2026,6.34,Placed,Siemens,Core Engineering,Site Engineer,On-Campus,7.6,7.600045
+PL2042,Jhanvi Mishra,IT,2024,8.03,Placed,Adobe,Product & Startups,Software Development Engineer,Pool Campus,30.1,30.100046
+PL2043,Vikram Pandey,CE,2025,8.58,Not Placed,,,,,,
+PL2044,Pooja Verma,ME,2024,7.26,Placed,Bosch,Core Engineering,Design Engineer,On-Campus,7.9,7.900048
+PL2045,Komal Thakur,CSE,2026,7.47,Not Placed,,,,,,
+PL2046,Harsh Bansal,CE,2026,7.31,Placed,Tata Projects,Core Engineering,Production Engineer,On-Campus,5.3,5.30005
+PL2047,Aditi Goel,ME,2025,8.86,Placed,Tech Mahindra,IT Services,Systems Engineer,Pool Campus,5.2,5.200051
+PL2048,Saurabh Rastogi,CE,2026,6.51,Placed,Mahindra & Mahindra,Core Engineering,Design Engineer,On-Campus,5.7,5.700052
+PL2049,Meera Saxena,ECE,2025,6.27,Placed,HCLTech,IT Services,Graduate Engineer Trainee,Pool Campus,4.5,4.500053
+PL2050,Sachin Bansal,ECE,2024,8.94,Not Placed,,,,,,
+PL2051,Siddharth Garg,IT,2024,8.72,Placed,Capgemini,IT Services,Analyst Programmer,On-Campus,6.6,6.600055
+PL2052,Kartik Patel,ECE,2026,7.02,Not Placed,,,,,,
+PL2053,Anjali Dubey,IT,2026,9.44,Placed,Infosys,IT Services,Systems Engineer,Off-Campus,6.1,6.100057
+PL2054,Parth Jain,IT,2023,7.9,Placed,Tech Mahindra,IT Services,Analyst Programmer,On-Campus,3.9,3.900058
+PL2055,Neha Mittal,CSE,2023,7.91,Placed,HCLTech,IT Services,Graduate Engineer Trainee,On-Campus,5,5.000059
+PL2056,Varun Kumar,IT,2023,7.7,Placed,Wipro,IT Services,Graduate Engineer Trainee,On-Campus,5.2,5.20006
+PL2057,Ayush Gupta,ECE,2026,7.27,Placed,Infosys,IT Services,Graduate Engineer Trainee,On-Campus,4.4,4.400061
+PL2058,Nandini Sharma,CSE,2025,8.2,Placed,Infosys,IT Services,Systems Engineer,On-Campus,5.3,5.300062
+PL2059,Devansh Gupta,CSE,2023,7.66,Placed,Accenture,Consulting & Analytics,Business Analyst,On-Campus,6,6.000063
+PL2060,Diya Saxena,CSE,2025,9.19,Placed,Accenture,Consulting & Analytics,Technology Analyst,Off-Campus,8.2,8.200064
+PL2061,Ananya Agarwal,ME,2024,8.54,Placed,Tata Motors,Core Engineering,Design Engineer,Off-Campus,7.8,7.800065
+PL2062,Neha Shah,ME,2024,7.07,Placed,Wipro,IT Services,Graduate Engineer Trainee,On-Campus,5,5.000066
+PL2063,Sachin Chatterjee,CE,2025,8.47,Placed,Tata Motors,Core Engineering,Site Engineer,On-Campus,7,7.000067
+PL2064,Siddharth Malik,CSE,2025,8.02,Placed,KPMG,Consulting & Analytics,Associate Consultant,On-Campus,7.4,7.400068
+PL2065,Sneha Kapoor,CE,2025,8.04,Not Placed,,,,,,
+PL2066,Devansh Kumar,ECE,2026,5.83,Not Placed,,,,,,
+PL2067,Karan Bansal,CSE,2025,8.91,Placed,Cognizant,IT Services,Analyst Programmer,On-Campus,6.8,6.800071
+PL2068,Varun Singh,CE,2024,6.82,Not Placed,,,,,,
+PL2069,Pankaj Kapoor,IT,2026,8.81,Placed,EY,Consulting & Analytics,Technology Analyst,On-Campus,8,8.000073
+PL2070,Rajat Joshi,ECE,2024,7.62,Placed,HCLTech,IT Services,Systems Engineer,On-Campus,6,6.000074
+PL2071,Tanvi Chauhan,CE,2026,9.32,Placed,L&T,Core Engineering,Production Engineer,On-Campus,7.5,7.500075
+PL2072,Anjali Das,ME,2025,7.08,Not Placed,,,,,,
+PL2073,Ishaan Agarwal,IT,2026,6.34,Placed,Cognizant,IT Services,Analyst Programmer,On-Campus,4,4.000077
+PL2074,Jhanvi Jain,IT,2026,6.41,Placed,Cognizant,IT Services,Associate Software Engineer,On-Campus,4.5,4.500078
+PL2075,Siddharth Rawat,ECE,2023,7.11,Placed,Samsung R&D,Electronics & Semiconductor,Verification Engineer,On-Campus,10,10.000079
+PL2076,Bhavna Bhatt,CE,2025,7.72,Placed,Ashok Leyland,Core Engineering,Production Engineer,On-Campus,6.5,6.50008
+PL2077,Palak Banerjee,IT,2023,6.86,Not Placed,,,,,,
+PL2078,Neha Agarwal,IT,2024,8.13,Not Placed,,,,,,
+PL2079,Aarushi Ansari,ECE,2025,6.5,Not Placed,,,,,,
+PL2080,Sakshi Verma,CSE,2025,8.01,Placed,Amazon,Product & Startups,Data Engineer,On-Campus,37,37.000084
+PL2081,Rohan Chauhan,ME,2024,8.31,Placed,L&T,Core Engineering,Site Engineer,Off-Campus,6.9,6.900085
+PL2082,Mayank Ansari,ECE,2026,7.9,Placed,Intel,Electronics & Semiconductor,Hardware Design Engineer,Off-Campus,19.5,19.500086
+PL2083,Sakshi Yadav,CE,2026,7.74,Placed,Tata Motors,Core Engineering,Site Engineer,On-Campus,6.7,6.700087
+PL2084,Naveen Mehta,CE,2023,7.56,Not Placed,,,,,,
+PL2085,Anjali Chatterjee,CSE,2025,7.73,Placed,Tech Mahindra,IT Services,Associate Software Engineer,On-Campus,4.4,4.400089
+PL2086,Diya Kumar,CSE,2023,7.73,Placed,KPMG,Consulting & Analytics,Associate Consultant,Off-Campus,6.7,6.70009
+PL2087,Kritika Singh,ME,2026,8.17,Placed,Siemens,Core Engineering,Graduate Engineer Trainee,On-Campus,8.8,8.800091
+PL2088,Nikhil Malik,ME,2026,8.54,Not Placed,,,,,,
+PL2089,Ayush Mishra,ME,2025,8.59,Placed,Siemens,Core Engineering,Design Engineer,Off-Campus,10.6,10.600093
+PL2090,Abhishek Iyer,ME,2025,7.76,Placed,Mahindra & Mahindra,Core Engineering,Design Engineer,On-Campus,7.3,7.300094
+PL2091,Aditi Khan,CSE,2026,7.59,Placed,KPMG,Consulting & Analytics,Business Analyst,On-Campus,7,7.000095
+PL2092,Swati Shah,IT,2026,7.8,Placed,EY,Consulting & Analytics,Business Analyst,On-Campus,8,8.000096
+PL2093,Mayank Das,CSE,2024,8.25,Placed,Accenture,Consulting & Analytics,Associate Consultant,On-Campus,7.4,7.400097
+PL2094,Neha Malik,CSE,2025,7.25,Placed,Tech Mahindra,IT Services,Systems Engineer,On-Campus,4.5,4.500098
+PL2095,Ishaan Bhatt,IT,2023,8.24,Placed,Flipkart,Product & Startups,Software Development Engineer,On-Campus,24.7,24.700099
+PL2096,Komal Pandey,CSE,2025,8.18,Placed,Adobe,Product & Startups,Software Development Engineer,On-Campus,35.7,35.7001
+PL2097,Rahul Siddiqui,CSE,2025,8.55,Placed,HCLTech,IT Services,Systems Engineer,On-Campus,5.9,5.900101
+PL2098,Vaishnavi Bhatt,CSE,2025,6.93,Placed,Amazon,Product & Startups,Associate Product Engineer,On-Campus,23.1,23.100102
+PL2099,Meera Mishra,IT,2025,7.48,Not Placed,,,,,,
+PL2100,Shreya Chaudhary,ECE,2025,7.99,Placed,Samsung R&D,Electronics & Semiconductor,Embedded Software Engineer,On-Campus,17.3,17.300104
+PL2101,Mayank Mehta,ME,2026,7.34,Not Placed,,,,,,
+PL2102,Shreya Singh,ECE,2023,7.38,Not Placed,,,,,,
+PL2103,Kavya Kumar,CSE,2023,8.22,Placed,Microsoft,Product & Startups,Data Engineer,On-Campus,42.2,42.200107
+PL2104,Ishaan Sharma,ME,2024,7.61,Placed,Tata Motors,Core Engineering,Production Engineer,On-Campus,6.8,6.800108
+PL2105,Mayank Goel,IT,2025,8.81,Placed,KPMG,Consulting & Analytics,Technology Analyst,On-Campus,7.7,7.700109
+PL2106,Lakshay Goel,CSE,2025,7.52,Not Placed,,,,,,
+PL2107,Kunal Siddiqui,CE,2026,8.51,Placed,Siemens,Core Engineering,Graduate Engineer Trainee,Pool Campus,10.1,10.100111
+PL2108,Saurabh Goel,ME,2026,7.05,Placed,L&T,Core Engineering,Graduate Engineer Trainee,On-Campus,4.8,4.800112
+PL2109,Shubham Patel,ECE,2023,7.23,Placed,Capgemini,IT Services,Systems Engineer,On-Campus,5.2,5.200113
+PL2110,Divya Shah,ECE,2024,5.8,Not Placed,,,,,,
+PL2111,Manish Garg,CSE,2023,8.03,Placed,TCS,IT Services,Analyst Programmer,On-Campus,6,6.000115
+PL2112,Anjali Patel,ECE,2024,7.66,Placed,HCLTech,IT Services,Analyst Programmer,On-Campus,6.4,6.400116
+PL2113,Tarun Rastogi,CSE,2024,7.89,Placed,Tech Mahindra,IT Services,Graduate Engineer Trainee,On-Campus,5.3,5.300117
+PL2114,Parth Mittal,CSE,2025,8.45,Placed,Capgemini,IT Services,Associate Software Engineer,On-Campus,5.7,5.700118
+PL2115,Priya Srivastava,ECE,2023,8.09,Not Placed,,,,,,
+PL2116,Vivaan Chatterjee,IT,2025,7.3,Placed,Tech Mahindra,IT Services,Analyst Programmer,On-Campus,4,4.00012
+PL2117,Ayush Chauhan,IT,2025,8.45,Placed,Deloitte,Consulting & Analytics,Business Analyst,On-Campus,10.2,10.200121
+PL2118,Tanvi Chaudhary,IT,2025,7.94,Placed,Wipro,IT Services,Analyst Programmer,Pool Campus,4.9,4.900122
+PL2119,Arjun Tyagi,CSE,2024,6.59,Placed,HCLTech,IT Services,Graduate Engineer Trainee,On-Campus,4,4.000123
+PL2120,Khushi Shah,ME,2024,6.51,Placed,Bosch,Core Engineering,Design Engineer,On-Campus,7.2,7.200124
+PL2121,Devansh Joshi,ECE,2024,7.61,Placed,TCS,IT Services,Graduate Engineer Trainee,On-Campus,4.8,4.800125
+PL2122,Karan Tiwari,CSE,2024,7.85,Placed,Cognizant,IT Services,Associate Software Engineer,On-Campus,5.2,5.200126
+PL2123,Isha Iyer,CE,2025,8.17,Placed,Bosch,Core Engineering,Design Engineer,On-Campus,7.6,7.600127
+PL2124,Varun Thakur,ECE,2025,7.4,Not Placed,,,,,,
+PL2125,Utkarsh Bansal,ECE,2024,8.58,Placed,TCS,IT Services,Associate Software Engineer,Pool Campus,5.2,5.200129
+PL2126,Sneha Bhatt,CSE,2026,7.57,Placed,Wipro,IT Services,Analyst Programmer,On-Campus,4.5,4.50013
+PL2127,Anjali Mishra,CE,2023,7.02,Not Placed,,,,,,
+PL2128,Aditya Yadav,IT,2025,5.8,Placed,Cognizant,IT Services,Systems Engineer,On-Campus,4,4.000132
+PL2129,Bhavna Jain,ME,2025,6.93,Not Placed,,,,,,
+PL2130,Harsh Tiwari,CSE,2026,6.52,Placed,HCLTech,IT Services,Analyst Programmer,On-Campus,4.9,4.900134
+PL2131,Sakshi Siddiqui,ECE,2026,6.86,Placed,Intel,Electronics & Semiconductor,Embedded Software Engineer,On-Campus,16.8,16.800135
+PL2132,Riya Bhatt,CSE,2025,7.04,Placed,Wipro,IT Services,Analyst Programmer,On-Campus,4.9,4.900136
+PL2133,Aditya Ansari,IT,2026,6.34,Placed,Infosys,IT Services,Graduate Engineer Trainee,On-Campus,3.7,3.700137
+PL2134,Isha Saxena,IT,2023,7.42,Placed,Wipro,IT Services,Systems Engineer,On-Campus,4.8,4.800138
+PL2135,Tanya Tyagi,ECE,2023,7.72,Not Placed,,,,,,
+PL2136,Riya Kapoor,ECE,2025,7.67,Placed,Samsung R&D,Electronics & Semiconductor,Hardware Design Engineer,On-Campus,14,14.00014
+PL2137,Radhika Siddiqui,IT,2024,7.52,Placed,Wipro,IT Services,Analyst Programmer,On-Campus,4.9,4.900141
+PL2138,Kunal Srivastava,CSE,2026,6.2,Placed,Tech Mahindra,IT Services,Systems Engineer,On-Campus,3.7,3.700142
+PL2139,Devansh Tiwari,ME,2025,8.6,Placed,Tata Projects,Core Engineering,Site Engineer,On-Campus,6.4,6.400143
+PL2140,Aarushi Gupta,ME,2024,6.97,Not Placed,,,,,,
+PL2141,Ananya Rawat,CSE,2023,6.39,Placed,Infosys,IT Services,Analyst Programmer,On-Campus,3.6,3.600145
+PL2142,Deepak Joshi,ECE,2026,8.03,Placed,Intel,Electronics & Semiconductor,Embedded Software Engineer,On-Campus,20.1,20.100146
+PL2143,Devansh Ansari,ME,2025,7.26,Not Placed,,,,,,
+PL2144,Rahul Singh,ECE,2026,7.04,Placed,Wipro,IT Services,Graduate Engineer Trainee,On-Campus,3.5,3.500148
+PL2145,Srishti Verma,IT,2024,7.95,Placed,Deloitte,Consulting & Analytics,Associate Consultant,On-Campus,7.8,7.800149
+PL2146,Tushar Sharma,CSE,2023,8.25,Placed,Tech Mahindra,IT Services,Graduate Engineer Trainee,On-Campus,4.6,4.60015
+PL2147,Pranav Thakur,ECE,2024,7.11,Placed,TCS,IT Services,Graduate Engineer Trainee,On-Campus,4.2,4.200151
+PL2148,Arjun Mittal,ME,2026,7.51,Not Placed,,,,,,
+PL2149,Neha Nair,IT,2023,8.41,Placed,Amazon,Product & Startups,Software Development Engineer,On-Campus,31,31.000153
+PL2150,Sneha Tyagi,CE,2024,7.51,Not Placed,,,,,,

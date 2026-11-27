@@ -1,0 +1,31 @@
+﻿FacultyID,Faculty Name,Department,Designation,Year,Experience Yrs,Courses Taught,Student Feedback,Student Pass Rate,Research Papers,Performance Score,Rating,Rank Key
+FAC101,Prof. Prakash Patel,CSE,Assistant Professor,2026,6,4,4.25,0.99,6,78.7,Very Good,78.700005
+FAC102,Dr. Mamta Reddy,ECE,Associate Professor,2023,18,5,4.11,0.936,8,86,Outstanding,86.000006
+FAC103,Dr. Usha Shah,ME,Associate Professor,2024,16,2,4.71,0.943,9,92,Outstanding,92.000007
+FAC104,Dr. Pradeep Srivastava,CE,Professor,2025,22,2,4.4,0.877,11,91.5,Outstanding,91.500008
+FAC105,Prof. Sunita Banerjee,IT,Assistant Professor,2023,6,4,4.51,0.967,0,68.1,Good,68.100009
+FAC106,Prof. Vinod Thakur,CSE,Assistant Professor,2023,4,4,3.99,0.936,0,62,Needs Improvement,62.00001
+FAC107,Prof. Seema Patel,ECE,Assistant Professor,2026,6,4,3.92,0.922,5,72,Good,72.000011
+FAC108,Prof. Suresh Shah,ME,Assistant Professor,2026,6,4,4.12,0.859,6,73.7,Good,73.700012
+FAC109,Dr. Arvind Sharma,CE,Professor,2026,23,4,4.13,0.981,9,90.5,Outstanding,90.500013
+FAC110,Prof. Vivek Saxena,IT,Assistant Professor,2024,7,4,3.46,0.899,7,72.2,Good,72.200014
+FAC111,Dr. Anita Pandey,CSE,Associate Professor,2023,16,3,3.49,0.961,7,78.8,Very Good,78.800015
+FAC112,Prof. Ashok Srivastava,ECE,Assistant Professor,2023,9,4,3.94,0.963,7,78.9,Very Good,78.900016
+FAC113,Prof. Anil Jain,ME,Assistant Professor,2024,11,4,3.71,0.839,5,70.4,Good,70.400017
+FAC114,Prof. Ramesh Saxena,CE,Assistant Professor,2023,11,4,3.93,0.886,2,67.5,Good,67.500018
+FAC115,Dr. Archana Mishra,IT,Associate Professor,2024,12,2,4.59,0.822,6,79.4,Very Good,79.400019
+FAC116,Prof. Renu Reddy,CSE,Assistant Professor,2025,7,5,3.95,0.99,1,66.8,Good,66.80002
+FAC117,Dr. Rajesh Joshi,ECE,Associate Professor,2026,17,4,3.52,0.857,9,80.4,Very Good,80.400021
+FAC118,Dr. Poonam Agarwal,ME,Associate Professor,2026,14,4,3.76,0.903,10,84.2,Very Good,84.200022
+FAC119,Mr. Nisha Dubey,CE,Guest Lecturer,2024,1,5,4.55,0.905,2,68.1,Good,68.100023
+FAC120,Prof. Sanjay Ansari,IT,Assistant Professor,2024,9,4,3.94,0.921,0,63.7,Needs Improvement,63.700024
+FAC121,Mr. Neeta Thakur,CSE,Guest Lecturer,2024,3,2,3.53,0.906,2,60.9,Needs Improvement,60.900025
+FAC122,Prof. Shalini Patel,ECE,Assistant Professor,2025,4,2,4.64,0.916,1,68.6,Good,68.600026
+FAC123,Dr. Dinesh Gupta,ME,Professor,2025,25,2,3.97,0.884,19,88.3,Outstanding,88.300027
+FAC124,Dr. Sunil Sharma,CE,Associate Professor,2026,11,2,3.99,0.983,11,86.9,Outstanding,86.900028
+FAC125,Dr. Rakesh Banerjee,IT,Associate Professor,2024,17,2,3.82,0.904,12,86.2,Outstanding,86.200029
+FAC126,Prof. Alok Goel,CSE,Assistant Professor,2023,3,5,4,0.895,4,68.4,Good,68.40003
+FAC127,Prof. Kavita Mittal,ECE,Assistant Professor,2025,8,5,3.99,0.984,2,69.4,Good,69.400031
+FAC128,Dr. Madhu Ansari,ME,Professor,2026,25,4,4.3,0.861,10,90.2,Outstanding,90.200032
+FAC129,Mr. Rekha Chatterjee,CE,Guest Lecturer,2026,2,4,3.58,0.882,0,56.1,Needs Improvement,56.100033
+FAC130,Dr. Manoj Yadav,IT,Professor,2023,28,5,4.48,0.925,17,93.6,Outstanding,93.600034

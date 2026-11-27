@@ -1,0 +1,97 @@
+POWER BI DESKTOP — BUILD GUIDE
+===============================
+
+A. IMPORT THE FIVE DATA FILES
+1. Extract this ZIP to a permanent folder, for example:
+   C:\Education_Student_Analytics_PowerBI_Project
+2. Open Power BI Desktop.
+3. Home > Get Data > Text/CSV.
+4. Import each file from 01_Data:
+   students.csv, attendance.csv, faculty.csv, placements.csv, courses.csv.
+5. For each file, select Transform Data if you need to check column types,
+   then choose Close & Apply.
+6. In Model view, create:
+   Students[StudentID] 1 -> 1 Attendance[StudentID] (single direction).
+   Faculty[FacultyID] 1 -> * Courses[FacultyID] only after checking that every
+   Courses[FacultyID] exists in Faculty.
+7. Do NOT link Placements to Students: the source has no StudentID. A name-based
+   relationship is not safe unless you independently validate every match.
+
+B. APPLY THE THEME
+1. View > Themes > Browse for themes.
+2. Select 02_PowerBI_Assets\Education_Analytics_Theme.json.
+
+C. CREATE MEASURES
+1. Select the appropriate table in the Fields pane.
+2. Modeling > New measure.
+3. Copy each measure from 02_PowerBI_Assets\Measures.dax one at a time.
+4. If a column name differs in your imported model, select the actual field
+   name from the Fields pane and adjust that measure.
+5. Format Pass Percentage, Average Attendance, Placement Record Rate and
+   Average Course Pass Rate as Percentage. Source decimal values should display
+   as percentages (do not multiply by 100 again).
+
+D. CREATE FIVE REPORT PAGES
+Use a 16:9 page size, light background, dark navy title, white cards and teal
+accent. Suggested page titles and visuals:
+
+PAGE 1 — OVERVIEW
+- Cards: Total Students, Average Total Marks, Average Attendance, Total Faculty
+- Clustered column: student count by Branch
+- Donut: students by Gender
+- Column: student count by Result
+- Bar: average Total Marks by Branch
+- Slicers: Branch, Year, Semester
+
+PAGE 2 — STUDENT ANALYTICS
+- Cards: Total Students, Average Total Marks, Average SGPA, Pass Percentage
+- Bar: student count by Branch
+- Donut: Grade distribution
+- Column: Pass vs Fail
+- Table: StudentID, Student Name, Branch, Semester, Total Marks, Result, Grade, SGPA
+- Slicers: Branch, Year, Semester, Gender
+
+PAGE 3 — ATTENDANCE ANALYTICS
+- Cards: Average Attendance, Classes Held, Classes Attended,
+  Students with Attendance Shortage
+- Donut: count of students by Status
+- Bar: average Attendance % by Branch
+- Table: StudentID, Student Name, Branch, Attendance %, Status
+- Slicers: Branch, Year, Semester
+
+PAGE 4 — PLACEMENT ANALYTICS
+- Cards: Placement Records, Placed Records, Placement Record Rate,
+  Average Package LPA
+- Donut: count of records by Status
+- Bar: placed records by Branch
+- Bar: placed records by Company
+- Table: Student Name, Branch, Year, Status, Company, Role, Offer Type, Package LPA
+- Slicers: Branch, Year, Status, Sector
+NOTE: Placement Record Rate is the proportion of placement rows with Status
+"Placed", not a verified institution-wide placement rate.
+
+PAGE 5 — FACULTY & COURSE ANALYTICS
+- Cards: Total Faculty, Average Faculty Performance, Total Courses,
+  Average Course Marks
+- Bar: average Performance Score by Faculty Name
+- Column: Average Marks by Course Name
+- Bar: Average Pass Rate by Branch
+- Table: Faculty Name, Department, Designation, Experience Yrs,
+  Performance Score, Rating
+- Slicers: Department, Branch, Year, Course Type
+
+E. PAGE NAVIGATION
+1. Insert > Buttons > Navigator > Page navigator.
+2. Place it consistently across the top or left side of every page.
+
+F. SAVE
+1. File > Save As.
+2. Save as Education_Student_Analytics.pbix in this project folder.
+3. Reopen the saved PBIX and verify that all five pages load.
+
+G. FINAL CHECKS
+- Check that all five tables show the expected row counts.
+- Check for errors in Power Query.
+- Confirm the relationship cardinalities and cross-filter directions.
+- Test each slicer.
+- Do not present sample data as verified real institutional outcomes.

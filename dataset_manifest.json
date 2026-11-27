@@ -1,0 +1,93 @@
+{
+  "source_workbook": "Education_Student_Analytics_System (1)(1).xlsx",
+  "generated_on": "2026-11-26",
+  "row_counts": {
+    "Students": 240,
+    "Attendance": 240,
+    "Faculty": 30,
+    "Placements": 150,
+    "Courses": 25
+  },
+  "headers": {
+    "Students": [
+      "StudentID",
+      "Student Name",
+      "Gender",
+      "Branch",
+      "Semester",
+      "Year",
+      "Internal Marks",
+      "External Marks",
+      "Total Marks",
+      "Result",
+      "Grade",
+      "SGPA",
+      "Rank Key"
+    ],
+    "Attendance": [
+      "StudentID",
+      "Student Name",
+      "Branch",
+      "Semester",
+      "Year",
+      "Classes Held",
+      "Classes Attended",
+      "Attendance %",
+      "Status",
+      "Total Marks",
+      "Rank Key"
+    ],
+    "Faculty": [
+      "FacultyID",
+      "Faculty Name",
+      "Department",
+      "Designation",
+      "Year",
+      "Experience Yrs",
+      "Courses Taught",
+      "Student Feedback",
+      "Student Pass Rate",
+      "Research Papers",
+      "Performance Score",
+      "Rating",
+      "Rank Key"
+    ],
+    "Placements": [
+      "PlacementID",
+      "Student Name",
+      "Branch",
+      "Year",
+      "CGPA",
+      "Status",
+      "Company",
+      "Sector",
+      "Role",
+      "Offer Type",
+      "Package LPA",
+      "Rank Key"
+    ],
+    "Courses": [
+      "CourseCode",
+      "Course Name",
+      "Branch",
+      "Semester",
+      "Year",
+      "Type",
+      "Credits",
+      "FacultyID",
+      "Faculty Name",
+      "Enrolled",
+      "Passed",
+      "Pass Rate",
+      "Avg Marks",
+      "Avg Attendance",
+      "Rating",
+      "Rank Key"
+    ]
+  },
+  "notes": [
+    "Demonstration/sample data from the supplied workbook.",
+    "Placements has no StudentID; no guessed student relationship was created.",
+    "Power BI native PBIX must be saved from Power BI Desktop."
+  ]
+}
